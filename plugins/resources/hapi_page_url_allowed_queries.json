@@ -10,7 +10,7 @@
       "requestType": "GET"
     },
     {
-      "path": "Composition/",
+      "path": "Composition/ANY_VALUE",
       "queryParams": {
         "identifier":"ANY_VALUE"
       },
@@ -20,7 +20,7 @@
       "requestType": "GET"
     },
     {
-      "path": "Binary/",
+      "path": "Binary/ANY_VALUE",
       "queryParams": {
         "_id":"ANY_VALUE"
       },
